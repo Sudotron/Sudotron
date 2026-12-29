@@ -6,13 +6,6 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=7AA2F7&center=true&vCenter=true&width=520&lines=0x48+0x65+0x6C+0x6C+0x6F;Python+%7C+Bots+%7C+Automation;Learning+AI+%2F+ML+and+DSA" alt="Typing intro"/>
 </p>
  
-<p align="center">
-  <a href="https://sudotron.github.io/Priyansh-Portfolio">
-    <img src="https://img.shields.io/badge/Portfolio-Visit-7AA2F7?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"/>
-  </a>
-  <img src="https://img.shields.io/badge/Discord-YOUR__DISCORD__ID-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"/>
-</p>
- 
 ---
  
 ## 🌐 Portfolio
@@ -33,8 +26,8 @@ Want the full picture? Check out my work at **[sudotron.github.io/Priyansh-Portf
  
 | Project | What it does |
 |---|---|
-| 🤖 **Telegram Group Management Bot** | Python bot for automating group moderation and admin controls |
-| 📡 **Content Subscription Bot** | Subscription-based news feed bot with user preference tracking |
+| ⛏️ **Clash Miner Discord Bot** | Clash of Clans bot for Discord with player and clan commands |
+| 📡 **Player Tracker** | Live Clash of Clans player tracking with notifications |
  
 ---
  
@@ -70,8 +63,11 @@ learning = [
 ## 💬 Let's Connect
  
 <p align="center">
-  <i>Open to collaborating on interesting projects!</i><br/>
-  Discord: <code>YOUR_DISCORD_ID</code>
+  <i>Open to collaborating on interesting projects!</i>
+</p>
+ 
+<p align="center">
+  <img src="https://img.shields.io/badge/Discord-YOUR__DISCORD__ID-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"/>
 </p>
  
 <p align="center">
