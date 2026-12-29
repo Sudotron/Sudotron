@@ -10,7 +10,7 @@
  
 ## 🌐 Portfolio
  
-Want the full picture? Check out my work at **[sudotron.github.io/Priyansh-Portfolio](https://sudotron.github.io/Priyansh-Portfolio)**
+Want the full picture? **[sudotron.github.io/Priyansh-Portfolio](https://sudotron.github.io/Priyansh-Portfolio)**
  
 ---
  
@@ -67,7 +67,7 @@ learning = [
 </p>
  
 <p align="center">
-  <img src="https://img.shields.io/badge/Discord-YOUR__DISCORD__ID-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"/>
+  <img src="https://img.shields.io/badge/Discord-[YOUR__DISCORD__ID](https://discord.com/users/1246115178903502969)-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"/>
 </p>
  
 <p align="center">
