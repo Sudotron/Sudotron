@@ -1,7 +1,6 @@
 # 0x48 0x65 0x6C 0x6C 0x6F 0x2C 0x20 0x41 0x6E 0x73 0x68 0x20 0x54 0x68 0x69 0x73 0x20 0x53 0x69 0x64 0x65 0x20 👋
 
-I'm a 2nd year CSE student passionate about building things with Python.
-Currently exploring **AI/ML** and working on automation projects.
+
 
 ---
 
@@ -42,11 +41,11 @@ Currently exploring **AI/ML** and working on automation projects.
 ## 🌱 Currently Learning
 
 - AI / ML fundamentals
-- Data Science with Python
-- DSA for placements
+- Unzipping the Apps
+- Data Structures And Algo
 
 ---
 
 <p align="center">
-  <i>Open to collaborating on interesting Python projects!</i>
+  <i>Open to collaborating on interesting projects!</i>
 </p>
